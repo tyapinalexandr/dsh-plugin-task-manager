@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task manager",
+    "description": "Shows programs running on this Mac or Windows PC in the Task manager sidebar panel. Quit, force quit, restart, or launch an application. System processes and DeepSeek Harness cannot be stopped, and restart discards unsaved work."
+  }
+}
